@@ -1,0 +1,62 @@
+{
+  "trend_up": {
+    "final_btc": 1.330184,
+    "max_drawdown": 0.0228,
+    "score_pbtc": 1299903013285,
+    "score_btc": 1.299903,
+    "filled_trades": 10,
+    "buys": 6,
+    "sells": 4,
+    "deterministic": true
+  },
+  "crash": {
+    "final_btc": 0.97336,
+    "max_drawdown": 0.0384,
+    "score_pbtc": 935940147433,
+    "score_btc": 0.93594,
+    "filled_trades": 40,
+    "buys": 17,
+    "sells": 23,
+    "deterministic": true
+  },
+  "sideways": {
+    "final_btc": 0.94741,
+    "max_drawdown": 0.068,
+    "score_pbtc": 882955621291,
+    "score_btc": 0.882956,
+    "filled_trades": 29,
+    "buys": 13,
+    "sells": 16,
+    "deterministic": true
+  },
+  "downtrend": {
+    "final_btc": 0.98072,
+    "max_drawdown": 0.0324,
+    "score_pbtc": 948932733272,
+    "score_btc": 0.948933,
+    "filled_trades": 6,
+    "buys": 3,
+    "sells": 3,
+    "deterministic": true
+  },
+  "rotation": {
+    "final_btc": 1.46824,
+    "max_drawdown": 0.0181,
+    "score_pbtc": 1441594758531,
+    "score_btc": 1.441595,
+    "filled_trades": 8,
+    "buys": 6,
+    "sells": 3,
+    "deterministic": true
+  },
+  "volatile_bull": {
+    "final_btc": 0.957077,
+    "max_drawdown": 0.0712,
+    "score_pbtc": 888889534415,
+    "score_btc": 0.88889,
+    "filled_trades": 49,
+    "buys": 23,
+    "sells": 26,
+    "deterministic": true
+  }
+}
